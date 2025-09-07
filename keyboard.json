@@ -1,0 +1,28 @@
+{
+  "keyboard_name": "macro3",
+  "manufacturer": "chap",
+  "maintainer": "chap",
+  "usb": { "vid": "0xFEED", "pid": "0x0001", "device_version": "0.0.1" },
+  "processor": "atmega32u4",
+  "bootloader": "caterina",
+
+  "matrix_pins": {
+    "direct": [
+      ["C6", "E6", "B2","B1","D0"]
+    ]
+  },
+
+  "diode_direction": "COL2ROW",
+
+  "layouts": {
+    "LAYOUT": {
+      "layout": [
+        { "matrix": [0, 0], "x": 0, "y": 0 },
+        { "matrix": [0, 1], "x": 1, "y": 0 },
+        { "matrix": [0, 2], "x": 2, "y": 0 },
+        { "matrix": [0, 3], "x": 3, "y": 0 },
+        { "matrix": [0, 4], "x": 3, "y": 0 }
+      ]
+    }
+  }
+}

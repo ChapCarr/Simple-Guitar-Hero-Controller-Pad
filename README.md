@@ -19,3 +19,5 @@ qmk compile -kb handwired/macro3 -km default
 qmk flash   -kb handwired/macro3 -km default
 ```
 
+### Future Additions 
+I have plans to learn to 3d print enclosures and would like to add a arcade style button to make it into a more permant build 
